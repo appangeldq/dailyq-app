@@ -1,0 +1,73 @@
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+ios/.generated/
+android/.gradle/
+
+# Android
+/android/**/gradlew
+/android/**/gradlew.bat
+/android/**/local.properties
+/android/**/gradle-wrapper.jar
+/android/**/.gradle
+/android/**/build/
+/android/**/captures/
+/android/**/.idea/
+/android/**/*.iml
+
+# iOS
+/ios/**/*.mode1v3
+/ios/**/*.mode2v3
+/ios/**/*.moved-aside
+/ios/**/*.pbxuser
+/ios/**/*.perspectivev3
+/ios/**/*sync/
+/ios/**/.sconsign.dblite
+/ios/**/.tags*
+/ios/**/.vagrant/
+/ios/**/DerivedData/
+/ios/**/Icon?
+/ios/**/Pods/
+/ios/**/.symonds/
+/ios/**/Flutter/flutter_export_environment.sh
+/ios/Flutter/.last_build_id
+
+# IntelliJ
+.idea/
+*.iml
+*.iws
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/launch.json
+!.vscode/tasks.json
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+Desktop.ini
+$RECYCLE.BIN/
+Thumbs.db
+
+# Archivos de configuración personal que pueden tener datos sensibles
+/local.properties
+/key.properties
+key.jks
+*.keystore
+*.jks
+*.p12
+*.key
+*.cert
